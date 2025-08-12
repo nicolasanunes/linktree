@@ -8,7 +8,7 @@
     <div v-if="show" class="dialog-container">
         <div class="dialog">
             <div class="dialog-header">
-                <h4>Share this</h4>
+                <h4>Compartilhe</h4>
                 <a class="close-btn" @click="show = !show">
                     <fa-icon icon="fa-solid fa-x" />
                 </a>
@@ -16,43 +16,43 @@
             <div class="dialog-body">
                 <a class="card-link-share" :href="fbShare" target="_blank" rel="noopener noreferrer">
                     <fa-icon class="box fb-brand" icon="fa-brands fa-facebook" />
-                    <p>Share on Facebook</p>
+                    <p>Compartilhe no Facebook</p>
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
                 <a class="card-link-share" :href="inShare" target="_blank" rel="noopener noreferrer">
                     <fa-icon class="box in-brand" icon="fa-brands fa-linkedin" />
-                    <p>Share on Linkedin</p>
+                    <p>Compartilhe no Linkedin</p>
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
                 <a class="card-link-share" :href="twShare" target="_blank" rel="noopener noreferrer">
                     <fa-icon class="box tw-brand" icon="fa-brands fa-twitter" />
-                    <p>Share on Twitter</p>
+                    <p>Compartilhe no Twitter</p>
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
                 <a class="card-link-share" :href="waShare" target="_blank" rel="noopener noreferrer">
                     <fa-icon class="box wa-brand" icon="fa-brands fa-whatsapp" />
-                    <p>Share via WhatsApp</p>
+                    <p>Compartilhe no WhatsApp</p>
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
                 <a class="card-link-share" :href="igShare" target="_blank" rel="noopener noreferrer">
                     <fa-icon class="box ig-brand" icon="fa-brands fa-instagram" />
-                    <p>Share via Instagram</p>
+                    <p>Compartilhe no Instagram</p>
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
                 <a class="card-link-share" :href="msnShare" target="_blank" rel="noopener noreferrer">
                     <fa-icon class="box msn-brand" icon="fa-brands fa-facebook-messenger" />
-                    <p>Share via Messenger</p>
+                    <p>Compartilhe no Messenger</p>
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
                 <a class="card-link-share" :href="emShare" target="_blank" rel="noopener noreferrer">
                     <fa-icon class="box em-brand" icon="fa-solid fa-envelope" />
-                    <p>Share via Email</p>
+                    <p>Compartilhe por Email</p>
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
@@ -74,7 +74,7 @@ export default {
     data() {
         return {
             show: false,
-            copyTxt: 'Copy',
+            copyTxt: 'Copiar',
             fbShare: 'https://www.facebook.com/sharer/sharer.php?u=https://nicolasanunes.github.io/linktree/',
             twShare: 'https://twitter.com/intent/tweet?text=Check%20out%20this%20Link%20-%20https://nicolasanunes.github.io/linktree/',
             inShare: 'https://www.linkedin.com/sharing/share-offsite/?url=https://nicolasanunes.github.io/linktree/',
@@ -100,9 +100,9 @@ export default {
             copyTextEl.textContent = this.copyShare;
             window.getSelection().removeAllRanges();
 
-            this.copyTxt = 'Copied!';
+            this.copyTxt = 'Copiado!';
             setTimeout(() => {
-                this.copyTxt = 'Copy';
+                this.copyTxt = 'Copiar';
             }, 3000);
         }
     }

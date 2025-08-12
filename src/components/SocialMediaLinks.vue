@@ -1,6 +1,6 @@
 <template>
     <div class="container">
-        <h2 class="subtitle ">Get in touch</h2>
+        <h2 class="subtitle ">Entre em contato</h2>
         <div class="link-container">
             <LinkComponent title="Nícolas Nunes" url="https://nicolasanunes.github.io/social-media-links/" />
             <LinkComponent title="Lucas Ferreira" url="https://lucashferreira.com.br/contato/" />
