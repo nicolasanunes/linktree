@@ -56,8 +56,7 @@
                     <fa-icon icon="fa-solid fa-chevron-right"></fa-icon>
                 </a>
 
-                <div class="card-link-copy" @click.prevent="onCopy()">
-                    <img width="20" height="20" src="logo.png" />
+                <div style="display: block; padding-bottom: 1rem;" class="card-link-copy" @click.prevent="onCopy()">
                     <p id="copyTextEl">{{ copyShare }}</p>
                     <div>
                         <fa-icon class="copy-icon" icon="fa-solid fa-copy" />
@@ -76,14 +75,14 @@ export default {
         return {
             show: false,
             copyTxt: 'Copy',
-            fbShare: 'https://www.facebook.com/sharer/sharer.php?u=https://nicolasanunes.github.io/social-media-links/',
-            twShare: 'https://twitter.com/intent/tweet?text=Check%20out%20this%20Link%20-%20https://nicolasanunes.github.io/social-media-links/',
-            inShare: 'https://www.linkedin.com/sharing/share-offsite/?url=https://nicolasanunes.github.io/social-media-links/',
+            fbShare: 'https://www.facebook.com/sharer/sharer.php?u=https://nicolasanunes.github.io/linktree/',
+            twShare: 'https://twitter.com/intent/tweet?text=Check%20out%20this%20Link%20-%20https://nicolasanunes.github.io/linktree/',
+            inShare: 'https://www.linkedin.com/sharing/share-offsite/?url=https://nicolasanunes.github.io/linktree/',
             igShare: 'https://www.instagram.com/direct/new',
-            waShare: 'https://web.whatsapp.com/send?text=Check+out+this+Link%21+-+https://nicolasanunes.github.io/social-media-links/',
+            waShare: 'https://web.whatsapp.com/send?text=Check+out+this+Link%21+-+https://nicolasanunes.github.io/linktree/',
             msnShare: 'https://www.messenger.com/new',
-            emShare: 'mailto:?subject=Hey%20check%20this%20out&body=https://nicolasanunes.github.io/social-media-links/',
-            copyShare: 'https://nicolasanunes.github.io/social-media-links/'
+            emShare: 'mailto:?subject=Hey%20check%20this%20out&body=https://nicolasanunes.github.io/linktree/',
+            copyShare: 'https://nicolasanunes.github.io/linktree/'
         };
     },
     methods: {
